@@ -1,0 +1,15 @@
+# Vecchi indirizzi del sito su Wix -> nuove pagine
+/inchiostro-vivo/post/:slug   /articoli/:slug/   301
+/inchiostro-vivo/blog/*       /articoli/         301
+/inchiostro-vivo/*            /                  301
+/inchiostro-vivo              /                  301
+/post/:slug                   /articoli/:slug/   301
+/blog/categories/*            /rubriche/         301
+/blog/*                       /articoli/         301
+/blog                         /articoli/         301
+/home                         /                  301
+/chi-siamo-1                  /chi-siamo/        301
+/about                        /chi-siamo/        301
+/contact                      /contatti/         301
+/feed.xml                     /rss.xml           301
+/blog-feed.xml                /rss.xml           301

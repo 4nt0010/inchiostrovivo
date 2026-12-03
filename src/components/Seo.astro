@@ -23,7 +23,7 @@ const ld = p.jsonld ? (Array.isArray(p.jsonld) ? p.jsonld : [p.jsonld]) : [];
 <title>{titoloPagina}</title>
 <meta name="description" content={descrizione} />
 <link rel="canonical" href={canonical} />
-{p.noindex && <meta name="robots" content="noindex" />}
+{p.noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="max-image-preview:large" />}
 <meta property="og:site_name" content={SITO.nome} />
 <meta property="og:locale" content="it_IT" />
 <meta property="og:type" content={p.tipo ?? "website"} />
