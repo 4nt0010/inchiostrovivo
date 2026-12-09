@@ -1,15 +1,15 @@
 ---
-title: "Il tempo da Seneca allo scrolling"
+title: Il tempo da Seneca allo scrolling
 date: 2026-06-15T15:00:17.970Z
 autori:
-  - "Sofia Casale"
+  - Sofia Casale
 rubriche:
   - filosofia-benessere-psicologia
-copertina: "/media/wix/0a0d0f_34133f91dca7469690f0f7726c56b67f.png"
+copertina: /media/wix/0a0d0f_34133f91dca7469690f0f7726c56b67f.png
 alt_copertina: ""
 ---
 
-Il celebre filosofo latino ha dedicato una parte consistente della propria riflessione alla definizione del sua personale visione del tempo, giungendo ad affermare un principio essenziale: le persone trascorrono la vita a pianificare il futuro o a rimpiangere il passato, senza appropriarsi del diritto di viversi il presente. Pone inoltre in evidenza come non sia la mancanza di tempo il dilemma, bensì la perdita, lo spreco di questo tesoro prezioso che la Natura ha concesso all'uomo.
+Il celebre filosofo latino ha dedicato una parte consistente della propria riflessione alla definizione della sua personale visione del tempo, giungendo ad affermare un principio essenziale: le persone trascorrono la vita a pianificare il futuro o a rimpiangere il passato, senza appropriarsi del diritto di viversi il presente. Pone inoltre in evidenza come non sia la mancanza di tempo il dilemma, bensì la perdita, lo spreco di questo tesoro prezioso che la Natura ha concesso all'uomo.
 
 La sua critica si applica benissimo alla nostra società, che cerca di colmare con occupazioni futili il dilagante senso di noia, e la totale incapacità di gestirla. Nella sua massima ”Non abbiamo poco tempo, ne perdiamo molto” si racchiude il senso di superficialità che caratterizza la nostra quotidianità, dominata dalle notifiche di uno smartphone. Dissipiamo la durata della vita in attività insignificanti e impegni fittizi, incapaci di dominarla e apprezzarne l’essenza e il valore. L’esempio più lampante di questa dissipazione contemporanea è lo scrolling infinito sui social media. Convinti di concederci una pausa innocente di cinque minuti, diventiamo succubi di algoritmi studiati in base alle nostre preferenze con l’obiettivo di  consumare contenuti in fretta, facendo calare il nostro livello di attenzione quotidiano.
 
